@@ -1,4 +1,9 @@
 # Basic-Computational-Astronomy
-**Learning exercises on (basic) Computational Astronomy course using Python language**
+**Learning exercises during courses on computational astronomy using the Python language**
 
-One of the preliminary courses in undergraduate **Astronomy studies** at Bandung Institute of Technology is **_Computational Astronomy_** where students learn the basics of numerical methods in astronomy through Python programming & computation. In this repository, hands-on exercises during practicum are given.
+One of the mandatory courses in the undergraduate **Astronomy** program at Bandung Institute of Technology (ITB) is **_Computational Astronomy_**, where students learn the basics of numerical methods in astronomy through Python programming & computation. In this repository, hands-on exercises during the practicum are provided. Additionally, there are 3 related elective courses for advanced study:
+* _Advanced Computational Astronomy_: advanced numerical methods and an introduction to Linux environments.
+* **_Topic in Computational Astrophysics_**: solid implementation of machine learning algorithms for astronomical data.
+* **_Statistics and Data Mining_**: advance statistical techniques and basics of machine learning.
+
+Coursework from the latter two is also included in this repository.
